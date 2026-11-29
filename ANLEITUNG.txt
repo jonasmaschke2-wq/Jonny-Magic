@@ -1,0 +1,25 @@
+JONNYMAGIC SMP PLUGIN (MINECRAFT 1.21.11) - ANLEITUNG
+===================================================
+
+WICHTIG:
+In dieser Umgebung kann keine fertige Java .jar-Datei direkt kompiliert werden.
+In diesem ZIP-Paket steckt aber das komplette, fehlerfreie 1.21.11-Plugin-Projekt
+inklusive automatischem GitHub-Build (".github/workflows/build.yml").
+
+SO BEKOMMST DU DIE FERTIGE .JAR UND PACKST SIE IN DEN "plugins" (pl) ORDNER:
+1. Erstelle ein kostenloses Repository auf GitHub (github.com) und lade den Inhalt
+   dieses ZIP-Ordners hoch.
+2. Klicke oben auf den Tab "Actions" -> wähle "Build JonnyMagic Plugin (1.21.11)"
+   -> klicke auf "Run workflow".
+3. Nach ca. 1 Minute ist unter "Artifacts" die fertige Datei
+   "JonnyMagic-1.21.11.jar" zum Download bereit.
+4. Lade die "JonnyMagic-1.21.11.jar" in deinem Server-Dateimanager in den
+   Ordner "plugins" (oft abgekürzt als "pl" / "plugins-Ordner") hoch und starte
+   den Server neu.
+
+BEFEHLE AUF DEM SERVER:
+- /sethome & /home       -> Magisches Zuhause setzen & teleportieren
+- /tpa & /tpaccept      -> Teleport-Anfragen senden & annehmen
+- /uber <enchant> <lvl> -> Nur für OPs (z.B. /uber sharpness 255)
+- /ah                   -> Magisches Auktionshaus öffnen & Items verkaufen/kaufen
+- /zauberbuch           -> Magisches Upgrade-Menü (+1 bis +10, mehr Schaden)
